@@ -3,7 +3,7 @@
   "name": "拼图（模板匹配）",
   "summary": "半自动拼图，智能识别行列数与方块位置",
   "cover": "assets/ui/cover.webp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "versionCode": 1,
   "author": {
     "name": "JoshCai233",
