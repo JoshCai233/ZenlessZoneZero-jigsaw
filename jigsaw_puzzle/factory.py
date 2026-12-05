@@ -8,13 +8,13 @@ from one_dragon.base.operation.application.application_factory import (
 from one_dragon.base.operation.application_base import Application
 
 from . import const
-from .app import SamplePluginApp
+from .app import JigsawPuzzleApp
 
 if TYPE_CHECKING:
     from zzz_od.context.zzz_context import ZContext
 
 
-class SamplePluginFactory(ApplicationFactory):
+class JigsawPuzzleFactory(ApplicationFactory):
     """示例插件工厂。"""
 
     def __init__(self, ctx: ZContext):
@@ -22,4 +22,4 @@ class SamplePluginFactory(ApplicationFactory):
         self.ctx: ZContext = ctx
 
     def create_application(self, instance_idx: int, group_id: str) -> Application:
-        return SamplePluginApp(self.ctx)
+        return JigsawPuzzleApp(self.ctx)
